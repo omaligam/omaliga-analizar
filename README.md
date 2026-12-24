@@ -1,0 +1,15 @@
+# omaliga-analizar
+
+Skill para Claude Code.
+
+## Instalación
+
+```bash
+git clone https://github.com/omaligam/omaliga-analizar ~/.claude/skills/omaliga-analizar
+```
+
+## Origen y licencia
+
+Basada en la skill `analizar` de https://github.com/soyenriquerocha/higgsfield-studio. Cambios: nuevo nombre en `SKILL.md` y este README.
+
+Licencia: MIT. Ver el archivo de licencia.
